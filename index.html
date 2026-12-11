@@ -4,29 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DIE VILLA GmbH, Kiel</title>
-<meta name="description" content="DIE VILLA GmbH aus Kiel: NYTTED, Woodluck und das Woderkant Festival.">
+<meta name="description" content="DIE VILLA GmbH aus Kiel: die Marken NYTTED und Woodluck und das Woderkant Festival zur Kieler Woche.">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap">
-<p class="place">Kiel</p>
-<h1 class="brand">DIE VILLA GmbH</h1>
-<p class="lead">Wir sind ein kleines Unternehmen aus Kiel. Unter unserem Dach laufen zwei eigene Marken und ein Festival.</p>
+<header class="wrap top">
+  <a class="mark" href="index.html">DIE VILLA <small>GmbH</small></a>
+  <nav><a href="#kontakt">Kontakt</a></nav>
 </header>
 <main>
-<section class="wrap">
-<h2>Unsere Bereiche</h2>
-<div class="grid">
-<div class="card"><h3>NYTTED</h3><p>Winter-Accessoires Made in Germany.</p><a href="https://nytted.com" rel="noopener">nytted.com</a></div>
-<div class="card"><h3>Woodluck</h3><p>Geschenkartikel.</p></div>
-<div class="card"><h3>Woderkant Festival</h3><p>Festival mit der Stadt Kiel im Rahmen der Kieler Woche.</p><a href="https://www.woderkant-festival.de" rel="noopener">woderkant-festival.de</a></div>
-</div>
+<section class="wrap hero">
+  <h1>Eigene Marken aus Kiel.</h1>
+  <p>Die DIE VILLA GmbH entwickelt und führt Marken für Winter-Accessoires und Geschenke und veranstaltet zur Kieler Woche das Woderkant Festival.</p>
 </section>
-<section class="wrap contact">
-<h2>Kontakt</h2>
-<p><a href="mailto:johann@dievilla.ventures">johann@dievilla.ventures</a></p>
+
+<section class="wrap brands" aria-label="Unsere Bereiche">
+  <a class="brand b-nytted" href="https://nytted.com" rel="noopener">
+    <div class="bg"><img src="img/nytted.jpg" alt="Zwei Menschen mit NYTTED-Mützen und Schals am Wasser der Kieler Förde" loading="eager"></div>
+    <div class="logo"><img src="img/nytted-logo.svg" alt="NYTTED"></div>
+    <div class="text"><p>Winter-Accessoires Made in Germany.</p><span class="go">nytted.com <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></div>
+  </a>
+  <div class="brand b-woodluck">
+    <div class="bg"></div>
+    <div class="logo"><img src="img/woodluck.png" alt="Woodluck Gifts"></div>
+    <div class="text"><p>Geschenkartikel.</p></div>
+  </div>
+  <a class="brand b-woderkant" href="https://www.woderkant-festival.de" rel="noopener">
+    <div class="bg"><img src="img/woderkant.jpg" alt="" loading="lazy"></div>
+    <div class="logo"><img src="img/woderkant-logo.svg" alt="Woderkant Festival"></div>
+    <div class="text"><p>Festival mit der Stadt Kiel im Rahmen der Kieler Woche.</p><span class="go">woderkant-festival.de <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></div>
+  </a>
+</section>
+
+<section class="wrap" id="kontakt">
+  <div class="contact">
+    <div>
+      <h2>Sprechen Sie uns an.</h2>
+      <p>Für Partner, Händler, Lieferanten und Sponsoren. Wir antworten persönlich.</p>
+    </div>
+    <a class="mail" href="mailto:johann@dievilla.ventures">johann@dievilla.ventures</a>
+  </div>
 </section>
 </main>
-<footer class="wrap"><span>© DIE VILLA GmbH, Kiel</span><a href="index.html">Start</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></footer>
+<footer class="wrap foot">
+  <span class="addr">DIE VILLA GmbH · Beselerallee 26 · 24105 Kiel</span>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+</footer>
 </body>
 </html>
