@@ -34,12 +34,12 @@ img{display:block;max-width:100%}
 a.brand:hover .bg img{transform:scale(1.04)}
 .brand .logo{padding:34px 32px 0}
 .brand .text{padding:0 32px 30px}
-.brand p{margin:0 0 18px;font-size:19px;line-height:1.35;max-width:24ch}
+.brand p{margin:0 0 18px;font-size:19px;line-height:1.35;max-width:28ch}
 .brand .go{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.28)}
 .brand .go svg{width:14px;height:14px;transition:transform .25s}
 a.brand:hover .go svg{transform:translate(2px,-2px)}
 
-.b-nytted .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,32,.55) 0%,rgba(10,22,32,0) 35%,rgba(10,22,32,0) 55%,rgba(10,22,32,.75) 100%)}
+.b-nytted .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,32,.55) 0%,rgba(10,22,32,0) 30%,rgba(10,22,32,.15) 50%,rgba(10,22,32,.88) 100%)}
 .b-nytted .logo img{width:min(240px,62%)}
 .b-woodluck{background:var(--walnut);color:#f3e6d4}
 .b-woodluck .bg{background:
